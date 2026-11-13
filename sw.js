@@ -1,7 +1,7 @@
 // Prefijo propio: al actualizar solo se borran las cachés de ESTA app.
 // Otras PWA del mismo dominio (marceoviedo1980.github.io) no se tocan.
 const CACHE_PREFIX = 'almacen-lp-';
-const CACHE_NAME = CACHE_PREFIX + 'v36';
+const CACHE_NAME = CACHE_PREFIX + 'v37';
 const LEGACY = /^farmacheck-v\d+$/; // nombres antiguos de esta misma app
 
 const STATIC_ASSETS = [
